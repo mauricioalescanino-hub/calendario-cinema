@@ -1,49 +1,9 @@
 {
-  "gerado_em": "14/12/2026 11:01",
-  "total": 160,
+  "gerado_em": "21/12/2026 11:01",
+  "total": 168,
   "filmes": [
     {
       "id": 1,
-      "titulo": "Malu tatu",
-      "distribuidora": "Olhar",
-      "estreia": "2026-12-17",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/malu-tatu"
-    },
-    {
-      "id": 2,
-      "titulo": "Intervenção",
-      "distribuidora": "Retrato, Primo Filmes",
-      "estreia": "2026-12-17",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/intervencao-0"
-    },
-    {
-      "id": 3,
-      "titulo": "Filhas da noite",
-      "distribuidora": "Descoloniza",
-      "estreia": "2026-12-17",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/filhas-da-noite"
-    },
-    {
-      "id": 4,
-      "titulo": "Duna - Parte 3",
-      "distribuidora": "Warner",
-      "estreia": "2026-12-17",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/duna-parte-3"
-    },
-    {
-      "id": 5,
       "titulo": "Cinco Julias",
       "distribuidora": "Elo Studios",
       "estreia": "2026-12-24",
@@ -53,7 +13,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cinco-julias"
     },
     {
-      "id": 6,
+      "id": 2,
       "titulo": "Victor, como Hugo",
       "distribuidora": "Autoral",
       "estreia": "2026-12-24",
@@ -63,7 +23,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/victor-como-hugo"
     },
     {
-      "id": 7,
+      "id": 3,
       "titulo": "(29/12) BTS world tour 'Arirang' in Jakarta: Live viewing",
       "distribuidora": "Trafalgar",
       "estreia": "2026-12-24",
@@ -73,7 +33,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/2912-bts-world-tour-arirang-jakarta-live-viewing"
     },
     {
-      "id": 8,
+      "id": 4,
       "titulo": "Covarde",
       "distribuidora": "O2 Play",
       "estreia": "2026-12-31",
@@ -83,7 +43,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/covarde"
     },
     {
-      "id": 9,
+      "id": 5,
       "titulo": "Uivo de inverno",
       "distribuidora": "Pandora",
       "estreia": "2026-12-31",
@@ -93,7 +53,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/uivo-de-inverno"
     },
     {
-      "id": 10,
+      "id": 6,
       "titulo": "(01/01) Angry Birds 3 - O filme",
       "distribuidora": "Paramount",
       "estreia": "2026-12-31",
@@ -103,7 +63,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/0101-angry-birds-3-o-filme"
     },
     {
-      "id": 11,
+      "id": 7,
       "titulo": "O homem do fraque verde",
       "distribuidora": "Nosotros y Los Demás",
       "estreia": "2027-01-07",
@@ -113,7 +73,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-homem-do-fraque-verde"
     },
     {
-      "id": 12,
+      "id": 8,
       "titulo": "A margem do rio",
       "distribuidora": "Vitrine",
       "estreia": "2027-01-07",
@@ -123,7 +83,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/margem-do-rio"
     },
     {
-      "id": 13,
+      "id": 9,
       "titulo": "Tigre de papel",
       "distribuidora": "Diamond Films",
       "estreia": "2027-01-07",
@@ -133,7 +93,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tigre-de-papel"
     },
     {
-      "id": 14,
+      "id": 10,
       "titulo": "As provadoras de Hitler",
       "distribuidora": "Pandora",
       "estreia": "2027-01-07",
@@ -143,7 +103,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/provadoras-de-hitler"
     },
     {
-      "id": 15,
+      "id": 11,
       "titulo": "Jumanji - Mundo real",
       "distribuidora": "Sony",
       "estreia": "2027-01-07",
@@ -153,7 +113,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/jumanji-mundo-real"
     },
     {
-      "id": 16,
+      "id": 12,
       "titulo": "River - Morte sem rosto",
       "distribuidora": "Diamond Films",
       "estreia": "2027-01-14",
@@ -163,7 +123,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/river-morte-sem-rosto"
     },
     {
-      "id": 17,
+      "id": 13,
       "titulo": "A bola preta",
       "distribuidora": "Paris",
       "estreia": "2027-01-14",
@@ -173,7 +133,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/bola-preta"
     },
     {
-      "id": 18,
+      "id": 14,
       "titulo": "Beekeeper 2 - Sem perdão",
       "distribuidora": "Amazon MGM Studios",
       "estreia": "2027-01-14",
@@ -183,7 +143,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/beekeeper-2-sem-perdao"
     },
     {
-      "id": 19,
+      "id": 15,
       "titulo": "Guardiões do reino",
       "distribuidora": "PlayArte",
       "estreia": "2027-01-14",
@@ -193,7 +153,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/guardioes-do-reino"
     },
     {
-      "id": 20,
+      "id": 16,
       "titulo": "Filhos de sangue e osso",
       "distribuidora": "Paramount",
       "estreia": "2027-01-14",
@@ -203,57 +163,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/filhos-de-sangue-e-osso"
     },
     {
-      "id": 21,
-      "titulo": "Artificial",
-      "distribuidora": "Paris",
+      "id": 17,
+      "titulo": "Acossado (relançamento)",
+      "distribuidora": "Pandora",
       "estreia": "2027-01-21",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/artificial"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/acossado-relancamento"
     },
     {
-      "id": 22,
-      "titulo": "O delator",
-      "distribuidora": "Imagem",
-      "estreia": "2027-01-21",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-delator"
-    },
-    {
-      "id": 23,
-      "titulo": "Rose",
-      "distribuidora": "Imovision",
-      "estreia": "2027-01-21",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/rose"
-    },
-    {
-      "id": 24,
-      "titulo": "Rolling Loud: Um festival de problemas",
-      "distribuidora": "A2 Filmes",
-      "estreia": "2027-01-21",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/rolling-loud-um-festival-de-problemas"
-    },
-    {
-      "id": 25,
-      "titulo": "Hershey",
-      "distribuidora": "Heaven Content",
-      "estreia": "2027-01-21",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/hershey"
-    },
-    {
-      "id": 26,
+      "id": 18,
       "titulo": "Lobis-Homem",
       "distribuidora": "Universal",
       "estreia": "2027-01-21",
@@ -263,7 +183,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/lobis-homem"
     },
     {
-      "id": 27,
+      "id": 19,
       "titulo": "Nosso Lar 3 - Vida eterna",
       "distribuidora": "Disney",
       "estreia": "2027-01-21",
@@ -273,7 +193,57 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/nosso-lar-3-vida-eterna"
     },
     {
-      "id": 28,
+      "id": 20,
+      "titulo": "Rose",
+      "distribuidora": "Imovision",
+      "estreia": "2027-01-21",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/rose"
+    },
+    {
+      "id": 21,
+      "titulo": "O delator",
+      "distribuidora": "Imagem",
+      "estreia": "2027-01-21",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-delator"
+    },
+    {
+      "id": 22,
+      "titulo": "Hershey",
+      "distribuidora": "Heaven Content",
+      "estreia": "2027-01-21",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/hershey"
+    },
+    {
+      "id": 23,
+      "titulo": "Rolling Loud: Um festival de problemas",
+      "distribuidora": "A2 Filmes",
+      "estreia": "2027-01-21",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/rolling-loud-um-festival-de-problemas"
+    },
+    {
+      "id": 24,
+      "titulo": "Artificial",
+      "distribuidora": "Paris",
+      "estreia": "2027-01-21",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/artificial"
+    },
+    {
+      "id": 25,
       "titulo": "O sentido da vida",
       "distribuidora": "Vitrine, SATO Company",
       "estreia": "2027-01-21",
@@ -283,14 +253,44 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-sentido-da-vida-0"
     },
     {
-      "id": 29,
-      "titulo": "Acossado (relançamento)",
-      "distribuidora": "Pandora",
-      "estreia": "2027-01-21",
+      "id": 26,
+      "titulo": "Elsinore",
+      "distribuidora": "Universal",
+      "estreia": "2027-01-28",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/acossado-relancamento"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/elsinore"
+    },
+    {
+      "id": 27,
+      "titulo": "Witch on the Holy Night: O filme",
+      "distribuidora": "Sony",
+      "estreia": "2027-01-28",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/witch-holy-night-o-filme"
+    },
+    {
+      "id": 28,
+      "titulo": "A grande estreia",
+      "distribuidora": "Imagem",
+      "estreia": "2027-01-28",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/grande-estreia"
+    },
+    {
+      "id": 29,
+      "titulo": "Tom Jobim - Este seu olhar",
+      "distribuidora": "H2O Films",
+      "estreia": "2027-01-28",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tom-jobim-este-seu-olhar"
     },
     {
       "id": 30,
@@ -304,16 +304,6 @@
     },
     {
       "id": 31,
-      "titulo": "Tom Jobim - Este seu olhar",
-      "distribuidora": "H2O Films",
-      "estreia": "2027-01-28",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tom-jobim-este-seu-olhar"
-    },
-    {
-      "id": 32,
       "titulo": "A era do gelo: Mundo de lava",
       "distribuidora": "Disney",
       "estreia": "2027-01-28",
@@ -323,37 +313,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/era-do-gelo-mundo-de-lava"
     },
     {
-      "id": 33,
-      "titulo": "Witch on the Holy Night: O filme",
-      "distribuidora": "Sony",
-      "estreia": "2027-01-28",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/witch-holy-night-o-filme"
-    },
-    {
-      "id": 34,
-      "titulo": "Elsinore",
-      "distribuidora": "Universal",
-      "estreia": "2027-01-28",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/elsinore"
-    },
-    {
-      "id": 35,
-      "titulo": "A grande estreia",
-      "distribuidora": "Imagem",
-      "estreia": "2027-01-28",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/grande-estreia"
-    },
-    {
-      "id": 36,
+      "id": 32,
       "titulo": "Na terra de Arto",
       "distribuidora": "Autoral",
       "estreia": "2027-02-04",
@@ -363,7 +323,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/na-terra-de-arto"
     },
     {
-      "id": 37,
+      "id": 33,
       "titulo": "Um amor",
       "distribuidora": "Pandora",
       "estreia": "2027-02-04",
@@ -373,7 +333,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/um-amor"
     },
     {
-      "id": 38,
+      "id": 34,
       "titulo": "Fjord",
       "distribuidora": "Diamond Films",
       "estreia": "2027-02-04",
@@ -383,7 +343,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/fjord"
     },
     {
-      "id": 39,
+      "id": 35,
       "titulo": "Missão 171",
       "distribuidora": "H2O Films",
       "estreia": "2027-02-04",
@@ -393,7 +353,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/missao-171"
     },
     {
-      "id": 40,
+      "id": 36,
       "titulo": "A entidade",
       "distribuidora": "Imagem",
       "estreia": "2027-02-04",
@@ -403,7 +363,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/entidade-0"
     },
     {
-      "id": 41,
+      "id": 37,
       "titulo": "Club Kid",
       "distribuidora": "California",
       "estreia": "2027-02-04",
@@ -413,7 +373,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/club-kid"
     },
     {
-      "id": 42,
+      "id": 38,
       "titulo": "Vestígios",
       "distribuidora": "Warner",
       "estreia": "2027-02-04",
@@ -423,7 +383,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/vestigios"
     },
     {
-      "id": 43,
+      "id": 39,
       "titulo": "Twice: This Is For... You",
       "distribuidora": "Universal",
       "estreia": "2027-02-04",
@@ -433,7 +393,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/twice-you"
     },
     {
-      "id": 44,
+      "id": 40,
       "titulo": "Karoshi: Código de honra",
       "distribuidora": "Paris",
       "estreia": "2027-02-04",
@@ -443,7 +403,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/karoshi-codigo-de-honra"
     },
     {
-      "id": 45,
+      "id": 41,
       "titulo": "O senhor das armas 2",
       "distribuidora": "Diamond Films",
       "estreia": "2027-02-11",
@@ -453,7 +413,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-senhor-das-armas-2"
     },
     {
-      "id": 46,
+      "id": 42,
       "titulo": "The Beast",
       "distribuidora": "Paris",
       "estreia": "2027-02-11",
@@ -463,7 +423,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/beast-0"
     },
     {
-      "id": 47,
+      "id": 43,
       "titulo": "Aventuras de Makunáima - Histórias encantadas da Amazônia",
       "distribuidora": "Filmes Que Voam",
       "estreia": "2027-02-11",
@@ -473,7 +433,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/aventuras-de-makunaima-historias-encantadas-da-amazonia"
     },
     {
-      "id": 48,
+      "id": 44,
       "titulo": "A vida por um sonho",
       "distribuidora": "Paramount",
       "estreia": "2027-02-11",
@@ -483,7 +443,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/vida-por-um-sonho"
     },
     {
-      "id": 49,
+      "id": 45,
+      "titulo": "As Crônicas de Nárnia: O sobrinho do mago",
+      "distribuidora": "Sony",
+      "estreia": "2027-02-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cronicas-de-narnia-o-sobrinho-do-mago"
+    },
+    {
+      "id": 46,
       "titulo": "Dia oito: O sopro do espírito",
       "distribuidora": "Kolbe Arte",
       "estreia": "2027-02-11",
@@ -493,37 +463,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/dia-oito-o-sopro-do-espirito"
     },
     {
-      "id": 50,
-      "titulo": "Nárnia: O sobrinho do mago",
-      "distribuidora": "Sony",
-      "estreia": "2027-02-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/narnia-o-sobrinho-do-mago"
-    },
-    {
-      "id": 51,
-      "titulo": "Família de sorte",
-      "distribuidora": "Gullane+, Elo Studios",
-      "estreia": "2027-02-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/familia-de-sorte"
-    },
-    {
-      "id": 52,
-      "titulo": "Asterix: O Reino da Núbia",
-      "distribuidora": "Imagem",
-      "estreia": "2027-02-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/asterix-o-reino-da-nubia"
-    },
-    {
-      "id": 53,
+      "id": 47,
       "titulo": "Super Charlie",
       "distribuidora": "Clube Filmes",
       "estreia": "2027-02-18",
@@ -533,37 +473,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/super-charlie"
     },
     {
-      "id": 54,
-      "titulo": "Magalhães",
-      "distribuidora": "Filmes do Estação",
-      "estreia": "2027-02-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/magalhaes"
-    },
-    {
-      "id": 55,
-      "titulo": "Como nasce um assassino",
-      "distribuidora": "Diamond Films/O2 Play",
-      "estreia": "2027-02-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/como-nasce-um-assassino"
-    },
-    {
-      "id": 56,
-      "titulo": "Pendulum",
-      "distribuidora": "Diamond Films",
-      "estreia": "2027-02-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/pendulum"
-    },
-    {
-      "id": 57,
+      "id": 48,
       "titulo": "Espelho de Tarsila",
       "distribuidora": "Gullane+",
       "estreia": "2027-02-18",
@@ -573,7 +483,47 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/espelho-de-tarsila"
     },
     {
-      "id": 58,
+      "id": 49,
+      "titulo": "Asterix: O Reino da Núbia",
+      "distribuidora": "Imagem",
+      "estreia": "2027-02-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/asterix-o-reino-da-nubia"
+    },
+    {
+      "id": 50,
+      "titulo": "Magalhães",
+      "distribuidora": "Filmes do Estação",
+      "estreia": "2027-02-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/magalhaes"
+    },
+    {
+      "id": 51,
+      "titulo": "Como nasce um assassino",
+      "distribuidora": "Diamond Films/O2 Play",
+      "estreia": "2027-02-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/como-nasce-um-assassino"
+    },
+    {
+      "id": 52,
+      "titulo": "Ary",
+      "distribuidora": "Elo Studios",
+      "estreia": "2027-02-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ary"
+    },
+    {
+      "id": 53,
       "titulo": "Guerra nas estrelas - 50º aniversário (relançamento)",
       "distribuidora": "Disney",
       "estreia": "2027-02-18",
@@ -583,7 +533,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/guerra-nas-estrelas-50o-aniversario-relancamento"
     },
     {
-      "id": 59,
+      "id": 54,
       "titulo": "Um longo inverno",
       "distribuidora": "Imovision",
       "estreia": "2027-02-18",
@@ -593,7 +543,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/um-longo-inverno"
     },
     {
-      "id": 60,
+      "id": 55,
+      "titulo": "Wicker: Feito sob medida",
+      "distribuidora": "Paris",
+      "estreia": "2027-02-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/wicker-feito-sob-medida"
+    },
+    {
+      "id": 56,
       "titulo": "Ykamiabas",
       "distribuidora": "Muiraquitã Filmes",
       "estreia": "2027-02-18",
@@ -603,7 +563,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ykamiabas"
     },
     {
-      "id": 61,
+      "id": 57,
       "titulo": "Marama - A herança do mal",
       "distribuidora": "Kajá",
       "estreia": "2027-02-18",
@@ -613,7 +573,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/marama-heranca-do-mal"
     },
     {
-      "id": 62,
+      "id": 58,
       "titulo": "Mulher desconhecida",
       "distribuidora": "California",
       "estreia": "2027-02-18",
@@ -623,87 +583,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/mulher-desconhecida"
     },
     {
-      "id": 63,
-      "titulo": "Wicker",
-      "distribuidora": "Paris",
+      "id": 59,
+      "titulo": "Pendulum",
+      "distribuidora": "Diamond Films",
       "estreia": "2027-02-18",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/wicker"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/pendulum"
     },
     {
-      "id": 64,
-      "titulo": "Tangles",
-      "distribuidora": "Vitrine",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tangles"
-    },
-    {
-      "id": 65,
-      "titulo": "9 templos para o céu",
-      "distribuidora": "Pandora",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/9-templos-para-o-ceu"
-    },
-    {
-      "id": 66,
-      "titulo": "Alphas",
-      "distribuidora": "Paris",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/alphas"
-    },
-    {
-      "id": 67,
-      "titulo": "Next Life",
-      "distribuidora": "A2 Filmes",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/next-life"
-    },
-    {
-      "id": 68,
-      "titulo": "The revenge of La Llorona",
-      "distribuidora": "Warner",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/revenge-la-llorona"
-    },
-    {
-      "id": 69,
-      "titulo": "K-pop: O debut",
-      "distribuidora": "Paramount",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/k-pop-o-debut"
-    },
-    {
-      "id": 70,
-      "titulo": "Elza",
-      "distribuidora": "Gullane+",
-      "estreia": "2027-02-25",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/elza-0"
-    },
-    {
-      "id": 71,
+      "id": 60,
       "titulo": "Bruna Surfistinha 2",
       "distribuidora": "Imagem",
       "estreia": "2027-02-25",
@@ -713,57 +603,107 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/bruna-surfistinha-2"
     },
     {
-      "id": 72,
-      "titulo": "Amigos em fuga",
+      "id": 61,
+      "titulo": "The revenge of La Llorona",
+      "distribuidora": "Warner",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/revenge-la-llorona"
+    },
+    {
+      "id": 62,
+      "titulo": "Next Life",
+      "distribuidora": "A2 Filmes",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/next-life"
+    },
+    {
+      "id": 63,
+      "titulo": "Tangles",
+      "distribuidora": "Vitrine",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tangles"
+    },
+    {
+      "id": 64,
+      "titulo": "Elza",
+      "distribuidora": "Gullane+",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/elza-0"
+    },
+    {
+      "id": 65,
+      "titulo": "K-pop: O debut",
+      "distribuidora": "Paramount",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/k-pop-o-debut"
+    },
+    {
+      "id": 66,
+      "titulo": "9 templos para o céu",
+      "distribuidora": "Pandora",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/9-templos-para-o-ceu"
+    },
+    {
+      "id": 67,
+      "titulo": "Predador Alpha",
       "distribuidora": "Paris",
       "estreia": "2027-02-25",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/amigos-em-fuga"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/predador-alpha"
     },
     {
-      "id": 73,
-      "titulo": "Se não eu, quem vai fazer você feliz?",
-      "distribuidora": "Downtown",
+      "id": 68,
+      "titulo": "Salomé",
+      "distribuidora": "Retrato",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/salome"
+    },
+    {
+      "id": 69,
+      "titulo": "Ciclo",
+      "distribuidora": "O2 Play",
+      "estreia": "2027-02-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ciclo"
+    },
+    {
+      "id": 70,
+      "titulo": "Homem ao mar",
+      "distribuidora": "Imovision",
       "estreia": "2027-03-04",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/se-nao-eu-quem-vai-fazer-voce-feliz"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/homem-ao-mar"
     },
     {
-      "id": 74,
-      "titulo": "Picaretas não vão pro céu",
-      "distribuidora": "Paris",
-      "estreia": "2027-03-04",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/picaretas-nao-vao-pro-ceu"
-    },
-    {
-      "id": 75,
-      "titulo": "Gatto",
-      "distribuidora": "Disney",
-      "estreia": "2027-03-04",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-pixar-0"
-    },
-    {
-      "id": 76,
-      "titulo": "Untitled Crunchyroll/Sony Film",
-      "distribuidora": "Sony",
-      "estreia": "2027-03-04",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-crunchyrollsony-film"
-    },
-    {
-      "id": 77,
+      "id": 71,
       "titulo": "Thomas Crown - A arte do crime",
       "distribuidora": "Amazon MGM Studios",
       "estreia": "2027-03-04",
@@ -773,7 +713,37 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/thomas-crown-arte-do-crime"
     },
     {
-      "id": 78,
+      "id": 72,
+      "titulo": "Se não eu, quem vai fazer você feliz?",
+      "distribuidora": "Downtown",
+      "estreia": "2027-03-04",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/se-nao-eu-quem-vai-fazer-voce-feliz"
+    },
+    {
+      "id": 73,
+      "titulo": "Picaretas não vão pro céu",
+      "distribuidora": "Paris",
+      "estreia": "2027-03-04",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/picaretas-nao-vao-pro-ceu"
+    },
+    {
+      "id": 74,
+      "titulo": "Gatto",
+      "distribuidora": "Disney",
+      "estreia": "2027-03-04",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-pixar-0"
+    },
+    {
+      "id": 75,
       "titulo": "5 centímetros por segundo",
       "distribuidora": "SATO Company",
       "estreia": "2027-03-04",
@@ -783,24 +753,54 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/5-centimetros-por-segundo"
     },
     {
-      "id": 79,
-      "titulo": "Untitled WB/NL event film 15",
-      "distribuidora": "Warner",
+      "id": 76,
+      "titulo": "Filhos do litoral central",
+      "distribuidora": "Mash Filmes, Pipa Pictures",
       "estreia": "2027-03-11",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-wbnl-event-film-15"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/filhos-do-litoral-central"
+    },
+    {
+      "id": 77,
+      "titulo": "O exorcista: Mártires",
+      "distribuidora": "Universal",
+      "estreia": "2027-03-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-universal-event-film-2"
+    },
+    {
+      "id": 78,
+      "titulo": "Amor fora do mapa",
+      "distribuidora": "Imagem",
+      "estreia": "2027-03-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/amor-fora-do-mapa"
+    },
+    {
+      "id": 79,
+      "titulo": "Amigos em fuga",
+      "distribuidora": "Paris",
+      "estreia": "2027-03-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/amigos-em-fuga"
     },
     {
       "id": 80,
-      "titulo": "The Chosen - Crucificação",
-      "distribuidora": "Amazon MGM Studios",
+      "titulo": "Bárbara não lhe adora",
+      "distribuidora": "Studio 10 Filmes",
       "estreia": "2027-03-11",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/chosen-crucificacao"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/barbara-nao-lhe-adora"
     },
     {
       "id": 81,
@@ -824,6 +824,26 @@
     },
     {
       "id": 83,
+      "titulo": "Untitled WB/NL event film 15",
+      "distribuidora": "Warner",
+      "estreia": "2027-03-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-wbnl-event-film-15"
+    },
+    {
+      "id": 84,
+      "titulo": "The Chosen - Crucificação",
+      "distribuidora": "Amazon MGM Studios",
+      "estreia": "2027-03-11",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/chosen-crucificacao"
+    },
+    {
+      "id": 85,
       "titulo": "Sedução",
       "distribuidora": "H2O Films",
       "estreia": "2027-03-11",
@@ -833,107 +853,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/seducao"
     },
     {
-      "id": 84,
-      "titulo": "Filhos do litoral central",
-      "distribuidora": "Pipa Pictures, Mash",
-      "estreia": "2027-03-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/filhos-do-litoral-central"
-    },
-    {
-      "id": 85,
-      "titulo": "O exorcista: Mártires",
-      "distribuidora": "Universal",
-      "estreia": "2027-03-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-universal-event-film-2"
-    },
-    {
       "id": 86,
-      "titulo": "Amor fora do mapa",
-      "distribuidora": "Imagem",
-      "estreia": "2027-03-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/amor-fora-do-mapa"
-    },
-    {
-      "id": 87,
-      "titulo": "Bárbara não lhe adora",
-      "distribuidora": "Studio 10 Filmes",
-      "estreia": "2027-03-11",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/barbara-nao-lhe-adora"
-    },
-    {
-      "id": 88,
-      "titulo": "O rouxinol",
-      "distribuidora": "Sony",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-rouxinol"
-    },
-    {
-      "id": 89,
-      "titulo": "The Comeback King",
-      "distribuidora": "Universal",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/comeback-king"
-    },
-    {
-      "id": 90,
-      "titulo": "Sonic 4 - O filme",
-      "distribuidora": "Paramount",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/sonic-4-o-filme"
-    },
-    {
-      "id": 91,
-      "titulo": "Nada a fazer",
-      "distribuidora": "ArtHouse",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/nada-fazer"
-    },
-    {
-      "id": 92,
-      "titulo": "Babies",
-      "distribuidora": "Diamond Films",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/babies"
-    },
-    {
-      "id": 93,
-      "titulo": "Canalhas",
-      "distribuidora": "Pandora",
-      "estreia": "2027-03-18",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/canalhas"
-    },
-    {
-      "id": 94,
       "titulo": "Rainha ao mar",
       "distribuidora": "Pandora",
       "estreia": "2027-03-18",
@@ -943,7 +863,37 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/rainha-ao-mar"
     },
     {
-      "id": 95,
+      "id": 87,
+      "titulo": "Babies",
+      "distribuidora": "Diamond Films",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/babies"
+    },
+    {
+      "id": 88,
+      "titulo": "Nada a fazer",
+      "distribuidora": "ArtHouse",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/nada-fazer"
+    },
+    {
+      "id": 89,
+      "titulo": "Canalhas",
+      "distribuidora": "Pandora",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/canalhas"
+    },
+    {
+      "id": 90,
       "titulo": "Cabras da peste 2",
       "distribuidora": "Paris",
       "estreia": "2027-03-18",
@@ -953,17 +903,57 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cabras-da-peste-2"
     },
     {
-      "id": 96,
-      "titulo": "Sede de sangue",
-      "distribuidora": "Paris",
+      "id": 91,
+      "titulo": "The Comeback King",
+      "distribuidora": "Universal",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/comeback-king"
+    },
+    {
+      "id": 92,
+      "titulo": "Sonic 4 - O filme",
+      "distribuidora": "Paramount",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/sonic-4-o-filme"
+    },
+    {
+      "id": 93,
+      "titulo": "Apenas 3 meninas",
+      "distribuidora": "Elo Studios",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/apenas-3-meninas"
+    },
+    {
+      "id": 94,
+      "titulo": "O rouxinol",
+      "distribuidora": "Sony",
+      "estreia": "2027-03-18",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-rouxinol"
+    },
+    {
+      "id": 95,
+      "titulo": "Não estamos sonhando",
+      "distribuidora": "Retrato",
       "estreia": "2027-03-25",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/sede-de-sangue-0"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/nao-estamos-sonhando"
     },
     {
-      "id": 97,
+      "id": 96,
       "titulo": "Bunker",
       "distribuidora": "Diamond Films",
       "estreia": "2027-03-25",
@@ -973,7 +963,27 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/bunker"
     },
     {
+      "id": 97,
+      "titulo": "Diários de uma apotecária: O tesouro da falecida dama",
+      "distribuidora": "Sony",
+      "estreia": "2027-03-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/diarios-de-uma-apotecaria-o-tesouro-da-falecida-dama"
+    },
+    {
       "id": 98,
+      "titulo": "Sede de sangue",
+      "distribuidora": "Paris",
+      "estreia": "2027-03-25",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/sede-de-sangue-0"
+    },
+    {
+      "id": 99,
       "titulo": "Paraíso prometido",
       "distribuidora": "Filmes do Estação",
       "estreia": "2027-03-25",
@@ -983,7 +993,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/paraiso-prometido"
     },
     {
-      "id": 99,
+      "id": 100,
       "titulo": "CoComelon: O filme",
       "distribuidora": "Universal",
       "estreia": "2027-03-25",
@@ -993,17 +1003,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cocomelon-o-filme"
     },
     {
-      "id": 100,
-      "titulo": "Apenas 3 meninas",
-      "distribuidora": "Elo Studios",
+      "id": 101,
+      "titulo": "Quem matou Narciso?",
+      "distribuidora": "Imovision",
       "estreia": "2027-03-25",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/apenas-3-meninas"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/quem-matou-narciso"
     },
     {
-      "id": 101,
+      "id": 102,
       "titulo": "Godzilla e Kong: Supernova",
       "distribuidora": "Warner",
       "estreia": "2027-03-25",
@@ -1013,27 +1023,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/godzilla-e-kong-supernova"
     },
     {
-      "id": 102,
-      "titulo": "Um homem perdido",
-      "distribuidora": "Kajá",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/um-homem-perdido"
-    },
-    {
       "id": 103,
-      "titulo": "Up Against It",
-      "distribuidora": "A2 Filmes",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/against-it"
-    },
-    {
-      "id": 104,
       "titulo": "The Surgeon",
       "distribuidora": "Sony",
       "estreia": "2027-04-01",
@@ -1043,57 +1033,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/surgeon"
     },
     {
-      "id": 105,
-      "titulo": "Vudu delivery",
-      "distribuidora": "Paris",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/vudu-delivery"
-    },
-    {
-      "id": 106,
-      "titulo": "Minha vida com Shurastey",
-      "distribuidora": "Paris",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/minha-vida-com-shurastey"
-    },
-    {
-      "id": 107,
-      "titulo": "Untitled Diamond Horror Event",
-      "distribuidora": "Diamond Films",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-diamond-horror-event"
-    },
-    {
-      "id": 108,
-      "titulo": "Untitled Universal event film",
-      "distribuidora": "Universal",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-universal-event-film-0"
-    },
-    {
-      "id": 109,
-      "titulo": "Untitled Disney #6",
-      "distribuidora": "Disney",
-      "estreia": "2027-04-01",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-disney-6"
-    },
-    {
-      "id": 110,
+      "id": 104,
       "titulo": "A última noite de Amore",
       "distribuidora": "Pandora",
       "estreia": "2027-04-01",
@@ -1103,7 +1043,77 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ultima-noite-de-amore"
     },
     {
+      "id": 105,
+      "titulo": "Untitled Diamond Horror Event",
+      "distribuidora": "Diamond Films",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-diamond-horror-event"
+    },
+    {
+      "id": 106,
+      "titulo": "Up Against It",
+      "distribuidora": "A2 Filmes",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/against-it"
+    },
+    {
+      "id": 107,
+      "titulo": "Um homem perdido",
+      "distribuidora": "Kajá",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/um-homem-perdido"
+    },
+    {
+      "id": 108,
+      "titulo": "Untitled Disney #6",
+      "distribuidora": "Disney",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-disney-6"
+    },
+    {
+      "id": 109,
+      "titulo": "Minha vida com Shurastey",
+      "distribuidora": "Paris",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/minha-vida-com-shurastey"
+    },
+    {
+      "id": 110,
+      "titulo": "Untitled Universal event film",
+      "distribuidora": "Universal",
+      "estreia": "2027-04-01",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-universal-event-film-0"
+    },
+    {
       "id": 111,
+      "titulo": "Isabel",
+      "distribuidora": "O2 Play",
+      "estreia": "2027-04-08",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/isabel"
+    },
+    {
+      "id": 112,
       "titulo": "Marta",
       "distribuidora": "Conspiração",
       "estreia": "2027-04-08",
@@ -1113,7 +1123,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/marta"
     },
     {
-      "id": 112,
+      "id": 113,
       "titulo": "Boys for life",
       "distribuidora": "Paramount",
       "estreia": "2027-04-08",
@@ -1123,7 +1133,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-paramount-event-film-6"
     },
     {
-      "id": 113,
+      "id": 114,
       "titulo": "Pânico calculado",
       "distribuidora": "Warner",
       "estreia": "2027-04-08",
@@ -1133,7 +1143,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/panico-calculado"
     },
     {
-      "id": 114,
+      "id": 115,
       "titulo": "Funk",
       "distribuidora": "Paris",
       "estreia": "2027-04-08",
@@ -1143,7 +1153,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/funk"
     },
     {
-      "id": 115,
+      "id": 116,
       "titulo": "Estranho amor",
       "distribuidora": "H2O Films",
       "estreia": "2027-04-08",
@@ -1153,34 +1163,24 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/estranho-amor"
     },
     {
-      "id": 116,
-      "titulo": "Cartas para Deus",
-      "distribuidora": "Imagem",
-      "estreia": "2027-04-15",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cartas-para-deus"
-    },
-    {
       "id": 117,
-      "titulo": "Monitor",
-      "distribuidora": "Diamond Films",
+      "titulo": "Interligados",
+      "distribuidora": "Universal",
       "estreia": "2027-04-15",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/monitor"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/interligados"
     },
     {
       "id": 118,
-      "titulo": "Cássia (relançamento)",
-      "distribuidora": "H2O Films",
+      "titulo": "Na linha de fogo",
+      "distribuidora": "Disney",
       "estreia": "2027-04-15",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cassia-relancamento"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/na-linha-de-fogo"
     },
     {
       "id": 119,
@@ -1194,26 +1194,16 @@
     },
     {
       "id": 120,
-      "titulo": "Interligados",
-      "distribuidora": "Universal",
+      "titulo": "Criaturas – Uma aventura entre dois mundos",
+      "distribuidora": "Retrato",
       "estreia": "2027-04-15",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/interligados"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/criaturas-uma-aventura-entre-dois-mundos"
     },
     {
       "id": 121,
-      "titulo": "Na linha de fogo",
-      "distribuidora": "Disney",
-      "estreia": "2027-04-15",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/na-linha-de-fogo"
-    },
-    {
-      "id": 122,
       "titulo": "Quatro meninas",
       "distribuidora": "ArtHouse, Filmes do Estação",
       "estreia": "2027-04-15",
@@ -1223,7 +1213,57 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/quatro-meninas"
     },
     {
+      "id": 122,
+      "titulo": "Cartas para Deus",
+      "distribuidora": "Imagem",
+      "estreia": "2027-04-15",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cartas-para-deus"
+    },
+    {
       "id": 123,
+      "titulo": "Cássia (relançamento)",
+      "distribuidora": "H2O Films",
+      "estreia": "2027-04-15",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cassia-relancamento"
+    },
+    {
+      "id": 124,
+      "titulo": "Monitor",
+      "distribuidora": "Diamond Films",
+      "estreia": "2027-04-15",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/monitor"
+    },
+    {
+      "id": 125,
+      "titulo": "Família de sorte",
+      "distribuidora": "Gullane+, Elo Studios",
+      "estreia": "2027-04-15",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/familia-de-sorte"
+    },
+    {
+      "id": 126,
+      "titulo": "(21/04) Deixa a vida me levar",
+      "distribuidora": "Paris",
+      "estreia": "2027-04-15",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/2104-deixa-vida-me-levar"
+    },
+    {
+      "id": 127,
       "titulo": "A pena mágica",
       "distribuidora": "Diamond Films",
       "estreia": "2027-04-22",
@@ -1233,7 +1273,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/pena-magica"
     },
     {
-      "id": 124,
+      "id": 128,
+      "titulo": "Tesouro Natterer",
+      "distribuidora": "O2 Play",
+      "estreia": "2027-04-22",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/tesouro-natterer"
+    },
+    {
+      "id": 129,
       "titulo": "O Fantasma da Ópera",
       "distribuidora": "California",
       "estreia": "2027-04-22",
@@ -1243,7 +1293,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-fantasma-da-opera"
     },
     {
-      "id": 125,
+      "id": 130,
       "titulo": "S.O.S. – Novo louco no Espaço",
       "distribuidora": "Amazon MGM Studios",
       "estreia": "2027-04-22",
@@ -1253,7 +1303,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/sos-novo-louco-no-espaco"
     },
     {
-      "id": 126,
+      "id": 131,
       "titulo": "A place in hell",
       "distribuidora": "Paramount",
       "estreia": "2027-04-22",
@@ -1263,17 +1313,27 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/place-hell"
     },
     {
-      "id": 127,
-      "titulo": "Geni e o zepelim",
-      "distribuidora": "Paris",
+      "id": 132,
+      "titulo": "Nimuendajú",
+      "distribuidora": "O2 Play",
       "estreia": "2027-04-22",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/geni-e-o-zepelim"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/nimuendaju"
     },
     {
-      "id": 128,
+      "id": 133,
+      "titulo": "Ela foi ali guardar o coração na geladeira",
+      "distribuidora": "Crisol Filmes",
+      "estreia": "2027-04-29",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ela-foi-ali-guardar-o-coracao-na-geladeira"
+    },
+    {
+      "id": 134,
       "titulo": "Everybody wants to fuck me",
       "distribuidora": "Imagem",
       "estreia": "2027-04-29",
@@ -1283,7 +1343,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/everybody-wants-fuck-me"
     },
     {
-      "id": 129,
+      "id": 135,
       "titulo": "O cobrador de fraque",
       "distribuidora": "Pandora, Gullane+",
       "estreia": "2027-04-29",
@@ -1293,7 +1353,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-cobrador-de-fraque"
     },
     {
-      "id": 130,
+      "id": 136,
       "titulo": "Risco total",
       "distribuidora": "Diamond Films",
       "estreia": "2027-04-29",
@@ -1303,47 +1363,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/risco-total"
     },
     {
-      "id": 131,
-      "titulo": "The Legend of Zelda",
+      "id": 137,
+      "titulo": "A lenda de Zelda",
       "distribuidora": "Sony",
       "estreia": "2027-04-29",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/legend-zelda"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/lenda-de-zelda"
     },
     {
-      "id": 132,
-      "titulo": "Fátima & Yolanda",
-      "distribuidora": "Lança Filmes",
-      "estreia": "2027-05-06",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/fatima-yolanda"
-    },
-    {
-      "id": 133,
-      "titulo": "Anything But Ghosts",
-      "distribuidora": "Universal",
-      "estreia": "2027-05-06",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/anything-ghosts"
-    },
-    {
-      "id": 134,
-      "titulo": "Pele de rinoceronte",
-      "distribuidora": "ArtHouse",
-      "estreia": "2027-05-06",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/pele-de-rinoceronte"
-    },
-    {
-      "id": 135,
+      "id": 138,
       "titulo": "Beach read",
       "distribuidora": "Disney",
       "estreia": "2027-05-06",
@@ -1353,7 +1383,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/beach-read"
     },
     {
-      "id": 136,
+      "id": 139,
+      "titulo": "Pele de rinoceronte",
+      "distribuidora": "ArtHouse",
+      "estreia": "2027-05-06",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/pele-de-rinoceronte"
+    },
+    {
+      "id": 140,
       "titulo": "A ressurreição de Cristo - Parte 1",
       "distribuidora": "Paris",
       "estreia": "2027-05-06",
@@ -1363,17 +1403,37 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/ressurreicao-de-cristo-parte-1"
     },
     {
-      "id": 137,
-      "titulo": "Chasing Red",
-      "distribuidora": "Diamond Films",
-      "estreia": "2027-05-13",
+      "id": 141,
+      "titulo": "Fátima & Yolanda",
+      "distribuidora": "Lança Filmes",
+      "estreia": "2027-05-06",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/chasing-red"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/fatima-yolanda"
     },
     {
-      "id": 138,
+      "id": 142,
+      "titulo": "Anything But Ghosts",
+      "distribuidora": "Universal",
+      "estreia": "2027-05-06",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/anything-ghosts"
+    },
+    {
+      "id": 143,
+      "titulo": "Privadas de suas vidas",
+      "distribuidora": "O2 Play",
+      "estreia": "2027-05-06",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/privadas-de-suas-vidas"
+    },
+    {
+      "id": 144,
       "titulo": "Casamento com sabor de laranja",
       "distribuidora": "Pandora",
       "estreia": "2027-05-13",
@@ -1383,7 +1443,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/casamento-com-sabor-de-laranja"
     },
     {
-      "id": 139,
+      "id": 145,
+      "titulo": "Chasing Red",
+      "distribuidora": "Diamond Films",
+      "estreia": "2027-05-13",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/chasing-red"
+    },
+    {
+      "id": 146,
       "titulo": "O legado de Mr. Catra",
       "distribuidora": "H2O Films",
       "estreia": "2027-05-13",
@@ -1393,7 +1463,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-legado-de-mr-catra"
     },
     {
-      "id": 140,
+      "id": 147,
       "titulo": "Oceânico",
       "distribuidora": "Filmes do Estação",
       "estreia": "2027-05-13",
@@ -1403,7 +1473,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/oceanico"
     },
     {
-      "id": 141,
+      "id": 148,
       "titulo": "F.A.S.T.",
       "distribuidora": "Warner",
       "estreia": "2027-05-13",
@@ -1413,7 +1483,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/fast"
     },
     {
-      "id": 142,
+      "id": 149,
+      "titulo": "Chá revelação",
+      "distribuidora": "Imagem",
+      "estreia": "2027-05-13",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cha-revelacao"
+    },
+    {
+      "id": 150,
       "titulo": "Dio Ride",
       "distribuidora": "Diamond Films",
       "estreia": "2027-05-20",
@@ -1423,7 +1503,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/dio-ride"
     },
     {
-      "id": 143,
+      "id": 151,
       "titulo": "Bad fairies",
       "distribuidora": "Warner",
       "estreia": "2027-05-20",
@@ -1433,7 +1513,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/bad-fairies-0"
     },
     {
-      "id": 144,
+      "id": 152,
       "titulo": "Guido",
       "distribuidora": "Downtown",
       "estreia": "2027-05-20",
@@ -1443,17 +1523,27 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/guido"
     },
     {
-      "id": 145,
-      "titulo": "Chá revelação",
-      "distribuidora": "Imagem",
+      "id": 153,
+      "titulo": "Querido mundo",
+      "distribuidora": "O2 Play",
       "estreia": "2027-05-20",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/cha-revelacao"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/querido-mundo"
     },
     {
-      "id": 146,
+      "id": 154,
+      "titulo": "Como treinar o seu dragão 2",
+      "distribuidora": "Universal",
+      "estreia": "2027-05-20",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/como-treinar-o-seu-dragao-2"
+    },
+    {
+      "id": 155,
       "titulo": "Todos os amantes da noite",
       "distribuidora": "Pandora",
       "estreia": "2027-05-27",
@@ -1463,7 +1553,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/todos-os-amantes-da-noite"
     },
     {
-      "id": 147,
+      "id": 156,
       "titulo": "Untitled Diamond / A24 Horror Event",
       "distribuidora": "Diamond Films",
       "estreia": "2027-05-27",
@@ -1473,7 +1563,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-diamond-a24-horror-event"
     },
     {
-      "id": 148,
+      "id": 157,
       "titulo": "Gosto de cereja (relançamento)",
       "distribuidora": "Paris",
       "estreia": "2027-05-27",
@@ -1483,7 +1573,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/gosto-de-cereja-relancamento"
     },
     {
-      "id": 149,
+      "id": 158,
       "titulo": "Twisted",
       "distribuidora": "Imagem",
       "estreia": "2027-05-27",
@@ -1493,7 +1583,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/twisted"
     },
     {
-      "id": 150,
+      "id": 159,
       "titulo": "O homem mais solitário da cidade",
       "distribuidora": "Autoral",
       "estreia": "2027-05-27",
@@ -1503,7 +1593,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-homem-mais-solitario-da-cidade"
     },
     {
-      "id": 151,
+      "id": 160,
       "titulo": "Star Wars: Starfighter",
       "distribuidora": "Disney",
       "estreia": "2027-05-27",
@@ -1513,37 +1603,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/star-wars-starfighter"
     },
     {
-      "id": 152,
-      "titulo": "The Catch",
-      "distribuidora": "Universal",
-      "estreia": "2027-06-03",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/catch"
-    },
-    {
-      "id": 153,
-      "titulo": "Deixa a vida me levar",
-      "distribuidora": "Paris",
-      "estreia": "2027-06-03",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/deixa-vida-me-levar"
-    },
-    {
-      "id": 154,
-      "titulo": "John Rambo",
-      "distribuidora": "Imagem",
-      "estreia": "2027-06-03",
-      "genero": null,
-      "sinopse": null,
-      "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/john-rambo"
-    },
-    {
-      "id": 155,
+      "id": 161,
       "titulo": "Skeletons",
       "distribuidora": "Sony",
       "estreia": "2027-06-03",
@@ -1553,7 +1613,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/skeletons"
     },
     {
-      "id": 156,
+      "id": 162,
       "titulo": "Gente ansiosa",
       "distribuidora": "Diamond Films",
       "estreia": "2027-06-03",
@@ -1563,7 +1623,17 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/gente-ansiosa"
     },
     {
-      "id": 157,
+      "id": 163,
+      "titulo": "John Rambo",
+      "distribuidora": "Imagem",
+      "estreia": "2027-06-03",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/john-rambo"
+    },
+    {
+      "id": 164,
       "titulo": "Che Guevara: Os últimos companheiros",
       "distribuidora": "Pandora",
       "estreia": "2027-06-10",
@@ -1573,7 +1643,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/che-guevara-os-ultimos-companheiros"
     },
     {
-      "id": 158,
+      "id": 165,
       "titulo": "O nascimento",
       "distribuidora": "Kolbe Arte",
       "estreia": "2027-06-10",
@@ -1583,7 +1653,7 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/o-nascimento"
     },
     {
-      "id": 159,
+      "id": 166,
       "titulo": "Possession",
       "distribuidora": "Paramount",
       "estreia": "2027-06-10",
@@ -1593,14 +1663,24 @@
       "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/possession"
     },
     {
-      "id": 160,
-      "titulo": "Como treinar o seu dragão 2",
-      "distribuidora": "Universal",
-      "estreia": "2027-06-10",
+      "id": 167,
+      "titulo": "Untitled Diamond Horror Event #2",
+      "distribuidora": "Diamond Films",
+      "estreia": "2027-06-17",
       "genero": null,
       "sinopse": null,
       "poster": null,
-      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/como-treinar-o-seu-dragao-2"
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/untitled-diamond-horror-event-2"
+    },
+    {
+      "id": 168,
+      "titulo": "Homem-Aranha: Além do Aranhaverso",
+      "distribuidora": "Sony",
+      "estreia": "2027-06-17",
+      "genero": null,
+      "sinopse": null,
+      "poster": null,
+      "urlExibidor": "https://www.filmeb.com.br/calendario-de-estreias/homem-aranha-alem-do-aranhaverso"
     }
   ]
 }
